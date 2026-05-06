@@ -1,0 +1,8 @@
+title: My Story — Legal
+description: Privacy Policy and Terms of Use for the My Story bedtime stories app.
+theme: jekyll-theme-cayman
+include:
+  - privacy.md
+  - terms.md
+  - privacy.ru.md
+  - terms.ru.md
